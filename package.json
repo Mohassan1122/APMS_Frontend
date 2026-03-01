@@ -1,0 +1,41 @@
+{
+  "name": "activity-planning-monitoring-system-frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1",
+    "vite-plugin-pwa": "^1.2.0"
+  },
+  "dependencies": {
+    "@fullcalendar/daygrid": "^6.1.20",
+    "@fullcalendar/interaction": "^6.1.20",
+    "@fullcalendar/react": "^6.1.20",
+    "@fullcalendar/timegrid": "^6.1.20",
+    "@tanstack/react-query": "^5.90.21",
+    "@tanstack/react-query-devtools": "^5.91.3",
+    "@tanstack/react-table": "^8.21.3",
+    "@vitejs/plugin-react": "^5.1.4",
+    "axios": "^1.13.5",
+    "bootstrap": "^5.3.8",
+    "date-fns": "^4.1.0",
+    "framer-motion": "^12.34.3",
+    "frappe-gantt-react": "^0.2.2",
+    "laravel-echo": "^2.3.0",
+    "pusher-js": "^8.4.0",
+    "react": "^19.2.4",
+    "react-bootstrap": "^2.10.10",
+    "react-date-range": "^2.0.1",
+    "react-dom": "^19.2.4",
+    "react-icons": "^5.5.0",
+    "react-router-dom": "^7.13.1",
+    "react-toastify": "^11.0.5",
+    "recharts": "^3.7.0"
+  }
+}
