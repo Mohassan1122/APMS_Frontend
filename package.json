@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "devDependencies": {
+    "sass-embedded": "^1.97.3",
     "typescript": "~5.9.3",
     "vite": "^7.3.1",
     "vite-plugin-pwa": "^1.2.0"
@@ -26,7 +27,6 @@
     "bootstrap": "^5.3.8",
     "date-fns": "^4.1.0",
     "framer-motion": "^12.34.3",
-    "frappe-gantt-react": "^0.2.2",
     "laravel-echo": "^2.3.0",
     "pusher-js": "^8.4.0",
     "react": "^19.2.4",

@@ -23,7 +23,6 @@ body {
   font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
   background: #f3fcfb;
   color: #334155;
-  overflow-x: hidden;
 }
 
 /* Layout */
@@ -359,4 +358,26 @@ body {
   background: rgba(0, 0, 0, 0.4);
   z-index: 999;
   backdrop-filter: blur(2px);
+}
+
+/* Gantt / Timeline Scroll */
+.gantt-card {
+  overflow: visible !important;
+}
+
+.gantt-scroll-container {
+  width: 100%;
+  overflow-x: auto;
+  padding: 1.5rem;
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+.gantt-scroll-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.gantt-scroll-container::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 4px;
 }

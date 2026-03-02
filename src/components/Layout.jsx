@@ -139,6 +139,7 @@ const Layout = () => {
                         <NavLink
                             key={item.to}
                             to={item.to}
+                            end={true}
                             className={({ isActive }) => `sidebar-link ${isActive ? 'active' : ''}`}
                         >
                             <span className="sidebar-icon">{item.icon}</span>

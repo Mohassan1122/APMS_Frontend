@@ -34,11 +34,15 @@ const CalendarView = () => {
                 default: break;
             }
 
+            // FullCalendar end dates are exclusive, so we add 1 day to the end date to make it inclusive in the UI
+            const endDate = new Date(a.end_date);
+            endDate.setDate(endDate.getDate() + 1);
+
             return {
                 id: a.id,
                 title: a.title,
                 start: a.start_date.split('T')[0],
-                end: a.end_date.split('T')[0], // Note: FullCalendar end date is exclusive, might need to add 1 day if we want it inclusive, but let's test first
+                end: endDate.toISOString().split('T')[0],
                 backgroundColor: color,
                 borderColor: color,
                 extendedProps: {
